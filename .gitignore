@@ -1,0 +1,40 @@
+﻿# Visual Studio
+.vs/
+*.user
+*.suo
+*.cache
+*.pdb
+*.log
+
+# Build folders
+bin/
+obj/
+
+# .NET Core
+*.runtimeconfig.json
+*.deps.json
+
+# Rider / VSCode (por si acaso)
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.txt
+*.log
+
+# Environment / config sensible
+appsettings.Development.json
+
+# Node (por si agregas frontend luego)
+node_modules/
+
+# ETL data files (IMPORTANTE)
+data/*.csv
+
+# Temp files
+*.tmp
+*.temp
